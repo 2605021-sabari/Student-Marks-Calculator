@@ -1,6 +1,25 @@
-<html>
-<style>
-   div{min-height:1em;}
-</style>
-<body><br/># Student Marks Calculator<br/><br/># Get marks from the user<br/>maths = float(input(&quot;Enter Mathematics marks: &quot;))<br/>python = float(input(&quot;Enter Python marks: &quot;))<br/>chemistry = float(input(&quot;Enter Chemistry marks: &quot;))<br/><br/># Calculate total and average<br/>total = maths + python + chemistry<br/>average = total / 3<br/><br/># Calculate grade<br/>if average &gt;= 80:<br/>    grade = &quot;A&quot;<br/>elif average &gt;= 60:<br/>    grade = &quot;B&quot;<br/>else:<br/>    grade = &quot;C&quot;<br/><br/># Display the result<br/>print(&quot;\n----- Student Marks Result -----&quot;)<br/>print(&quot;Total Marks:&quot;, total)<br/>print(&quot;Average Marks:&quot;, round(average, 2))<br/>print(&quot;Grade:&quot;, grade)<br/></body>
-</html>
+
+# Student Marks Calculator
+
+# Get marks from the user
+maths = float(input("Enter Mathematics marks: "))
+python = float(input("Enter Python marks: "))
+chemistry = float(input("Enter Chemistry marks: "))
+
+# Calculate total and average
+total = maths + python + chemistry
+average = total / 3
+
+# Calculate grade
+if average >= 80:
+    grade = "A"
+elif average >= 60:
+    grade = "B"
+else:
+    grade = "C"
+
+# Display the result
+print("\n----- Student Marks Result -----")
+print("Total Marks:", total)
+print("Average Marks:", round(average, 2))
+print("Grade:", grade)
